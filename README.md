@@ -3,7 +3,7 @@
 ## Project Description
 This is a mini project developed as part of the Agile Processes practical.
 
-## Project Objective
+## Project Objectiv
 To understand Agile methodology and learn team collaboration using GitHub.
 
 ## Team Members
